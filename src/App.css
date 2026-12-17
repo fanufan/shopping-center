@@ -1,4 +1,8 @@
 
+*{
+  margin: 0;
+  padding: 0;
+}
 .hero {
   min-height: 400px;
   background: linear-gradient(120deg, #1e40af, #3b82f6);
