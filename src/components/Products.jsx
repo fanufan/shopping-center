@@ -2,7 +2,7 @@ import "./Products.css";
 
 function Products() {
   return (
-    <section className="products">
+    <section className="products" id="products">
       <h2>Our Products</h2>
       <p>Explore our latest collection</p>
 

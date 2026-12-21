@@ -35,3 +35,14 @@
   font-size: 13px;
   margin-bottom: 0;
 }
+
+@media (max-width: 550px) {
+  .footer {
+    padding: 36px 20px;
+  }
+
+  .footer-links {
+    flex-wrap: wrap;
+    gap: 14px 22px;
+  }
+}

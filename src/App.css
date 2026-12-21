@@ -1,10 +1,11 @@
 
-*{
+* {
   margin: 0;
   padding: 0;
 }
+
 .hero {
-  min-height: 400px;
+  min-height: clamp(360px, 55vh, 500px);
   background: linear-gradient(120deg, #1e40af, #3b82f6);
   display: flex;
   align-items: center;
@@ -17,7 +18,7 @@
 }
 
 .hero h1 {
-  font-size: 45px;
+  font-size: clamp(34px, 5vw, 45px);
   margin-bottom: 20px;
 }
 
@@ -40,4 +41,26 @@
 
 .hero button:hover {
   background: #e5e7eb;
+}
+
+@media (max-width: 700px) {
+  .hero {
+    min-height: 330px;
+    padding: 48px 6%;
+  }
+
+  .hero p {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 420px) {
+  .hero {
+    min-height: 300px;
+    padding: 40px 20px;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
 }

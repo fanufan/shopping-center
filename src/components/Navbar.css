@@ -6,6 +6,7 @@ nav {
   padding: 18px 7%;
   background-color: white;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  gap: 20px;
 }
 
 nav h2 {
@@ -35,4 +36,35 @@ nav button {
   padding: 10px 18px;
   border-radius: 5px;
   cursor: pointer;
+}
+
+@media (max-width: 700px) {
+  nav {
+    flex-wrap: wrap;
+    padding: 14px 5%;
+  }
+
+  nav h2 {
+    font-size: 22px;
+  }
+
+  nav div {
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
+    gap: 12px;
+    padding-top: 12px;
+    border-top: 1px solid #e5e7eb;
+  }
+
+  nav button {
+    margin-left: auto;
+  }
+}
+
+@media (max-width: 420px) {
+  nav div {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
 }

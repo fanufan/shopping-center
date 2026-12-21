@@ -2,8 +2,8 @@ import "./Footer.css";
 
 function Footer() {
   return (
-    <footer className="footer">
-      <h2>ShopCenter</h2>
+    <footer className="footer" id="contact">
+      <h2 id="about">ShopCenter</h2>
 
       <p>Simple shopping. Better living.</p>
 
