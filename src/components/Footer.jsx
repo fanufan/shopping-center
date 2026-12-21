@@ -1,17 +1,20 @@
 import "./Footer.css";
+import { Link } from "react-router-dom";
 
 function Footer() {
   return (
-    <footer className="footer" id="contact">
-      <h2 id="about">ShopCenter</h2>
+    <footer className="footer">
+      <h2>ShopCenter</h2>
 
       <p>Simple shopping. Better living.</p>
 
       <div className="footer-links">
-        <a href="/">Home</a>
-        <a href="#products">Products</a>
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
+        <Link to="/">Home</Link>
+        <Link to="/products">Products</Link>
+        <Link to="/about">About</Link>
+        <Link to="/contact">Contact</Link>
+        <Link to="/login">Log in</Link>
+        <Link to="/register">Register</Link>
       </div>
 
       <p className="copyright">© 2026 ShopCenter. All rights reserved.</p>

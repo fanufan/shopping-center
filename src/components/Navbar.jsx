@@ -1,4 +1,5 @@
 import "./Navbar.css";
+import { Link } from "react-router-dom";
 import { useCart } from "../context/CartContext";
 
 function Navbar() {
@@ -6,20 +7,20 @@ function Navbar() {
 
   return (
     <nav>
-      <h2>ShopCenter</h2>
+      <h2><Link to="/">ShopCenter</Link></h2>
 
-      <div>
-        <a href="/">Home</a>
-        <a href="#products">Products</a>
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
+      <div className="nav-links">
+        <Link to="/">Home</Link>
+        <Link to="/products">Products</Link>
+        <Link to="/about">About</Link>
+        <Link to="/contact">Contact</Link>
+        <Link to="/login">Log in</Link>
+        <Link to="/register">Register</Link>
       </div>
 
-      <button type="button" onClick={() => {
-        document.getElementById("cart")?.scrollIntoView();
-      }}>
+      <Link className="cart-link" to="/cart">
         Cart ({cartCount})
-      </button>
+      </Link>
     </nav>
   );
 }

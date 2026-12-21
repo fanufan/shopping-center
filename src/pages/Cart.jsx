@@ -1,6 +1,7 @@
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import { useCart } from "../context/CartContext";
+import { Link } from "react-router-dom";
 import "./Cart.css";
 
 function Cart() {
@@ -32,7 +33,10 @@ function Cart() {
           </div>
 
           {cartItems.length === 0 ? (
-            <p className="empty-cart">Your cart is empty.</p>
+            <div className="empty-cart">
+              <p>Your cart is empty.</p>
+              <Link to="/products">Continue Shopping</Link>
+            </div>
           ) : (
             <>
               <div className="cart-items">
@@ -76,8 +80,13 @@ function Cart() {
               </div>
 
               <div className="cart-summary">
-                <p>{cartCount} {cartCount === 1 ? "item" : "items"}</p>
-                <strong>Total: ${total}</strong>
+                <div>
+                  <p>{cartCount} {cartCount === 1 ? "item" : "items"}</p>
+                  <strong>Total: ${total.toFixed(2)}</strong>
+                </div>
+                <Link to="/checkout" className="checkout-button">
+                  Proceed to Checkout
+                </Link>
               </div>
             </>
           )}

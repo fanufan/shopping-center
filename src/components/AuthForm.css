@@ -1,0 +1,129 @@
+.auth-page {
+  display: grid;
+  min-height: 65vh;
+  place-items: center;
+  padding: 56px 20px;
+  background: #f8fafc;
+}
+
+.auth-card {
+  width: min(100%, 440px);
+  padding: clamp(24px, 5vw, 40px);
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  background: white;
+  box-shadow: 0 12px 32px rgb(15 23 42 / 6%);
+  color: #172554;
+}
+
+.auth-eyebrow {
+  margin-bottom: 12px;
+  color: #2563eb;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+.auth-card h1 {
+  margin-bottom: 10px;
+  font-size: clamp(28px, 6vw, 36px);
+}
+
+.auth-intro,
+.auth-switch {
+  color: #64748b;
+  line-height: 1.6;
+}
+
+.auth-form {
+  display: grid;
+  gap: 10px;
+  margin-top: 26px;
+}
+
+.auth-form label {
+  margin-top: 6px;
+  color: #334155;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.auth-form input {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  color: #172554;
+  font: inherit;
+}
+
+.auth-form input:focus {
+  outline: 2px solid #93c5fd;
+  border-color: #2563eb;
+}
+
+.password-input {
+  position: relative;
+}
+
+.password-input input {
+  padding-right: 48px;
+}
+
+.auth-form .password-toggle {
+  position: absolute;
+  top: 50%;
+  right: 4px;
+  display: grid;
+  width: 38px;
+  min-height: 38px;
+  margin: 0;
+  padding: 8px;
+  transform: translateY(-50%);
+  background: transparent;
+  color: #64748b;
+}
+
+.auth-form .password-toggle:hover {
+  background: transparent;
+  color: #1e40af;
+}
+
+.password-toggle svg {
+  width: 20px;
+  height: 20px;
+}
+
+.auth-form button {
+  min-height: 46px;
+  margin-top: 12px;
+  border: 0;
+  border-radius: 6px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 700;
+}
+
+.auth-form button:hover {
+  background: #1e40af;
+}
+
+.auth-feedback {
+  color: #475569;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.auth-switch {
+  margin-top: 24px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.auth-switch a {
+  color: #2563eb;
+  font-weight: 700;
+}
