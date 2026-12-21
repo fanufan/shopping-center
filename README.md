@@ -18,3 +18,4 @@ If you are developing a production application, we recommend using TypeScript wi
 =======
 # shopping-center
 >>>>>>> 6c2804f59ac38ad5c49fcfabcfc33346d7ab9a1f
+

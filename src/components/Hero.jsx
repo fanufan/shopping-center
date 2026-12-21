@@ -13,6 +13,12 @@ function Hero() {
 
         <button>Shop Now</button>
       </div>
+      <div className="hero-visual">
+        <img
+          src="public/images/pc-1.jpg"
+          alt="PC from the ShopCenter collection"
+        />
+      </div>
     </section>
   );
 }
