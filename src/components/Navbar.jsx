@@ -1,6 +1,9 @@
 import "./Navbar.css";
+import { useCart } from "../context/CartContext";
 
 function Navbar() {
+  const { cartCount } = useCart();
+
   return (
     <nav>
       <h2>ShopCenter</h2>
@@ -12,7 +15,11 @@ function Navbar() {
         <a href="#contact">Contact</a>
       </div>
 
-      <button>Cart (0)</button>
+      <button type="button" onClick={() => {
+        document.getElementById("cart")?.scrollIntoView();
+      }}>
+        Cart ({cartCount})
+      </button>
     </nav>
   );
 }
