@@ -6,7 +6,7 @@
 
 .hero {
   min-height: clamp(360px, 55vh, 500px);
-  background: linear-gradient(120deg, #1e40af, #3b82f6);
+  background: linear-gradient(120deg, #860e91, #3b82f6);
   display: flex;
   align-items: center;
   padding: 40px 8%;
@@ -40,7 +40,7 @@
 }
 
 .hero button:hover {
-  background: #e5e7eb;
+  background: #bdc8df;
 }
 
 @media (max-width: 700px) {
