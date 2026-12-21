@@ -1,5 +1,5 @@
 import "./Navbar.css";
-import { Link } from "react-router-dom";
+import { Link, NavLink } from "react-router-dom";
 import { useCart } from "../context/CartContext";
 
 function Navbar() {
@@ -10,17 +10,17 @@ function Navbar() {
       <h2><Link to="/">ShopCenter</Link></h2>
 
       <div className="nav-links">
-        <Link to="/">Home</Link>
-        <Link to="/products">Products</Link>
-        <Link to="/about">About</Link>
-        <Link to="/contact">Contact</Link>
-        <Link to="/login">Log in</Link>
-        <Link to="/register">Register</Link>
+        <NavLink to="/" end>Home</NavLink>
+        <NavLink to="/products">Products</NavLink>
+        <NavLink to="/about">About</NavLink>
+        <NavLink to="/contact">Contact</NavLink>
+        <NavLink to="/login">Log in</NavLink>
+        <NavLink to="/register">Register</NavLink>
       </div>
 
-      <Link className="cart-link" to="/cart">
+      <NavLink className="cart-link" to="/cart">
         Cart ({cartCount})
-      </Link>
+      </NavLink>
     </nav>
   );
 }

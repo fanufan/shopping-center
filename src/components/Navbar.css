@@ -37,6 +37,14 @@ nav a:hover {
   color: #2563eb;
 }
 
+.nav-links a.active {
+  color: #2563eb;
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 6px;
+}
+
 nav button {
   background-color: #2563eb;
   color: white;
@@ -54,6 +62,12 @@ nav button {
   color: white;
   text-decoration: none;
   white-space: nowrap;
+}
+
+.cart-link:hover,
+.cart-link.active {
+  background: #1e40af;
+  color: white;
 }
 
 @media (max-width: 700px) {

@@ -9,7 +9,7 @@ function Home() {
       <Navbar />
       <main>
         <Hero />
-        <Products />
+        <Products limit={4} />
       </main>
       <Footer />
     </>
