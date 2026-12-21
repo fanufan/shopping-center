@@ -47,18 +47,18 @@
   margin-bottom: 25px;
 }
 
-.hero button {
+.hero-shop-link {
+  display: inline-block;
   background: white;
   color: #2563eb;
-  border: none;
   padding: 13px 25px;
   border-radius: 6px;
   font-size: 16px;
   font-weight: bold;
-  cursor: pointer;
+  text-decoration: none;
 }
 
-.hero button:hover {
+.hero-shop-link:hover {
   background: #bdc8df;
 }
 
